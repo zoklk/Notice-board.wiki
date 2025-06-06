@@ -31,11 +31,10 @@ config | 설정 파일 관련 작업 (e.g., yml, yaml, CI/CD 설정 등)
 <h3>1-2. 예시</h3>
 
 <pre><code>feat: 로그인 기능 구현
-
 - 잘못된 비밀번호 시 401 반환하도록 수정
 </code></pre>
-<pre><code>refactor: UserService 코드 리팩토링
 
+<pre><code>refactor: UserService 코드 리팩토링
 - 중복 로직 제거 및 함수 분리
 </code></pre>
 
@@ -53,25 +52,25 @@ ex. Feat/#12 회원가입 API 구현
 <h3>2-2. PR 본문 템플릿</h3>
 <pre><code class="language-markdown">
 
-## 🔘Part
-- BE
+\#\# 🔘Part
+\- BE
 <br/>
 
-## 🔎 작업 내용
-- 기능에서 어떤 부분이
-- 구현되었는지 설명해주세요
+\#\# 🔎 작업 내용
+\- 기능에서 어떤 부분이
+\- 구현되었는지 설명해주세요
 <br/>
 
-## 📸 이미지 첨부
+\#\# 📸 이미지 첨부
 <br/>
 
-## 🔧 앞으로의 과제
-- 내일 할 일을
-- 적어주세요
+\#\# 🔧 앞으로의 과제
+\- 내일 할 일을
+\- 적어주세요
 <br/>
 
-## ➕ 이슈 링크
-- close [레포 이름 #이슈번호](이슈 주소)  
+\#\# ➕ 이슈 링크
+\- close [레포 이름 #이슈번호](이슈 주소)  
 <br/>
 </code></pre>
 </body></html><!--EndFragment-->
