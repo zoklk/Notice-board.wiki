@@ -15,20 +15,45 @@
 ---
 <h2>2️⃣ Merge strategy</h2>
 <ul>
-  <li><strong>feature → dev</strong>:<br></li>
+  <li><strong>feature → dev</strong>:</li>
   <ul>
     <li>로컬에서 <code>git rebase -i HEAD~N</code>으로 squash 수행</li>
+    <li>
+      옵션표:
+      <table border="1">
+        <thead>
+          <tr>
+            <th>옵션</th>
+            <th>설명</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>pick</td>
+            <td>그대로 사용</td>
+          </tr>
+          <tr>
+            <td>reword</td>
+            <td>메시지만 수정</td>
+          </tr>
+          <tr>
+            <td>edit</td>
+            <td>커밋 자체 수정 가능</td>
+          </tr>
+          <tr>
+            <td>squash</td>
+            <td>이전 pick 커밋에 합침 (메시지는 병합됨)</td>
+          </tr>
+          <tr>
+            <td>fixup</td>
+            <td>이전 pick 커밋에 합침 (메시지는 버림)</td>
+          </tr>
+        </tbody>
+      </table>
+    </li>
     <li>PR에서는 create merge를 사용하여 분기 표시</li>
-
-옵션 | 설명
--- | --
-pick | 그대로 사용
-reword | 메시지만 수정
-edit | 커밋 자체 수정 가능
-squash | 이전 pick 커밋에 합침 (메시지는 병합됨)
-fixup | 이전 pick 커밋에 합침 (메시지는 버림)
-
   </ul>
+
   <li><strong>dev → main</strong>:</li>
   <ul>
     <li>Rebase and Merge 전략 사용</li>
