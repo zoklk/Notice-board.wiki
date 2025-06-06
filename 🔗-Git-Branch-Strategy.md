@@ -19,6 +19,15 @@
   <ul>
     <li>로컬에서 <code>git rebase -i HEAD~N</code>으로 squash 수행</li>
     <li>PR에서는 create merge를 사용하여 분기 표시</li>
+
+옵션 | 설명
+-- | --
+pick | 그대로 사용
+reword | 메시지만 수정
+edit | 커밋 자체 수정 가능
+squash | 이전 pick 커밋에 합침 (메시지는 병합됨)
+fixup | 이전 pick 커밋에 합침 (메시지는 버림)
+
   </ul>
   <li><strong>dev → main</strong>:</li>
   <ul>
